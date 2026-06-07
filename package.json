@@ -1,0 +1,11 @@
+{
+  "name": "be-proposals-tracker",
+  "version": "1.0.0",
+  "description": "Brand Experience Proposals Tracker — auto-syncs with ClickUp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": { "node": ">=16" }
+}
